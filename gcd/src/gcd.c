@@ -10,5 +10,6 @@ long long int gcd (long long int a, long long int b){ 		//The gcd function calcu
 	else        						//Otherwise,
 		 return gcd(b,a%b);				//the function calculates the greatest common divisor of the numbers b and a mod b. 
 }
-
+int main (int argc, char *argv[]){				//The command argc is used in order to check how many numbers are provided by the user.
+    long long int final_result;
 
