@@ -12,4 +12,7 @@ long long int gcd (long long int a, long long int b){ 		//The gcd function calcu
 }
 int main (int argc, char *argv[]){				//The command argc is used in order to check how many numbers are provided by the user.
     long long int final_result;
-
+    if (argc != 3) {						//The arguments that are provided from the user be exactly 3: the name of the program and the two numbers of which we want
+								//to calculate the great common divisor. 
+        printf("Usage: %s <num1> <num2>\n", argv[0]);
+        return 1;						//Otherwise, the program should be terminated with the exit code: 1
