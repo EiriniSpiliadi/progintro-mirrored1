@@ -16,3 +16,10 @@ int main (int argc, char *argv[]){				//The command argc is used in order to che
 								//to calculate the great common divisor. 
         printf("Usage: %s <num1> <num2>\n", argv[0]);
         return 1;						//Otherwise, the program should be terminated with the exit code: 1
+    }								//The atoll function is used in this program in order to convert the command-line arguments from string to long long integers
+    long long int num1 = atoll(argv[1]);			//The first number that is provided by the user is converted from string to long long integer.
+    long long int num2 = atoll(argv[2]);			//The second number that is provided by the user is converted from string to long long integer.
+    if (num1 == 0 || num2 == 0) {				//If one or two of the numbers that are provided by the user have the value 0,
+	printf("Please a valid number\n"); 
+        return 1; 						//then the program should be terminated with the exit code: 1
+    }			
