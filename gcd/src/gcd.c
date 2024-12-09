@@ -23,3 +23,10 @@ int main (int argc, char *argv[]){				//The command argc is used in order to che
 	printf("Please a valid number\n"); 
         return 1; 						//then the program should be terminated with the exit code: 1
     }			
+    final_result=gcd(num1, num2); 				//The variable "final_result" is used for the value of the function to be returned.
+    if (num1<0||num2<0)						//If one or two of the numbers that are provided by the user is negative, 
+    printf("gcd(%lld, %lld)= %lld\n", num1, num2, final_result*(-1));//then the greatest common divisor should be modified in order to be positive.
+    else 							//In any other case,
+    printf("gcd(%lld, %lld)= %lld\n", num1, num2, final_result);//the greatest common divisor of the two numbers provided is printed as it is.
+    return 0;							//The program is terminated with the exit code: 0.
+}
