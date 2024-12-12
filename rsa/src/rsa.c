@@ -24,6 +24,7 @@ long long int gcd (long long int a, long long int b){ 		//The gcd function calcu
 }
 
 
+
 long long int phi(long long int d){            //d=N(=p*q)
         int number=0, i;                             
         for (i=1; i<d; i++){
@@ -32,3 +33,19 @@ long long int phi(long long int d){            //d=N(=p*q)
         }
         return number;
 }
+
+long long int mod_pow (long long int m, long long int e, long long int N){
+    if (m == 1)
+        return 0;
+    long long int result = 1;
+    m = m % N ;
+    while (e > 0){
+    if (e % 2 == 1) {
+      result = (result*m) % N;
+    }
+    m = (m*m) % N;
+    e ++;     
+    }
+    return result;
+}
+  
