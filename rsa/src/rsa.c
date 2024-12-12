@@ -23,3 +23,12 @@ long long int gcd (long long int a, long long int b){ 		//The gcd function calcu
 		 return gcd(b,a%b);				//the function calculates the greatest common divisor of the numbers b and a mod b. 
 }
 
+
+long long int phi(long long int d){            //d=N(=p*q)
+        int number=0, i;                             
+        for (i=1; i<d; i++){
+            if (gcd(i,d) == 1)
+                number++;
+        }
+        return number;
+}
