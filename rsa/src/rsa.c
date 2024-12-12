@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 long long int is_prime (long long int x){
         int i; 
         if (x<=1){
