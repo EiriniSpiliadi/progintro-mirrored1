@@ -7,10 +7,19 @@ long long int is_prime (long long int x){
             return 1;
         }
         for (i=2; i<x; i++){
-            if (x%i!=0){
-                return 0;
-            }
-            else 
+            if (x%i==0){
                 return 1;
-        }
+            }
+	 }
+     	return 1;
 }
+
+
+long long int gcd (long long int a, long long int b){ 		//The gcd function calculates the greatest common divisor of two numbers that are given from the user
+								// based on the Euclidean algorithm.
+	if (a%b==0)						//If the operation a mod b=0
+		return b;					//then the function returns to the program the value of b.
+	else        						//Otherwise,
+		 return gcd(b,a%b);				//the function calculates the greatest common divisor of the numbers b and a mod b. 
+}
+
