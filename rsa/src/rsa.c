@@ -63,7 +63,11 @@ int main (int argc, char *argv[]){
     long long int q= atoll(argv[5]);
     long long int m;
     long long int N=p*q;
-    scanf("%lld", &m);
+    if (scanf("%lld", &m)!= 1) {
+        printf("Please enter a valid number\n");
+	return 1;
+    }
+
     if (m>N){
         printf("Message is larger than N\n");
         return 1;
