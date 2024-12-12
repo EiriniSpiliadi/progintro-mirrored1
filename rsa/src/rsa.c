@@ -49,3 +49,49 @@ long long int mod_pow (long long int m, long long int e, long long int N){
     return result;
 }
   
+
+
+
+int main (int argc, char *argv[]){
+    if (argc != 6) {
+        printf("Usage: %s enc|dec <exp_exp> <priv_exp> <prime1> <prime2>\n", argv[0]);
+        return 1;
+    }
+    long long int e= atoll(argv[2]);
+    long long int d= atoll(argv[3]);
+    long long int p= atoll(argv[4]);
+    long long int q= atoll(argv[5]);
+    long long int m;
+    long long int N=p*q;
+    scanf("%lld", &m);
+    if (m>N){
+        printf("Message is larger than N\n");
+        return 1;
+    }
+    if (strcmp(argv[1], "enc")!=0 && strcmp(argv[1],"dec")!=0){
+        printf(" First argument must be 'enc' or 'dec'\n");
+        return 1;
+    }
+    if (e<0 || d<0 || p<0 || q<0 || m<0 ){
+        printf("Negative numbers are not allowed.\n");
+        return 1;
+    }
+    if (is_prime(p)!=0 || is_prime(q)!=0){
+        printf("p and q must be prime\n");
+        return 1;
+    } 
+    if (gcd(e, phi(N))!=1){
+        printf(" e is not coprime with phi(N)\n");
+    } 
+    if (e*(d%phi(N))!=1){
+        printf("e * d mod phi(N) is not 1\n");
+        return 1;
+    }
+    if (strcmp(argv[1], "enc")==0 ){
+        printf("%lld\n", mod_pow(m, e, N));
+    } else { 
+        printf("%lld\n", mod_pow(m, d, N));
+    }
+return 0;
+}
+
