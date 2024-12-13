@@ -61,6 +61,8 @@ gcd(1000000000000000000, 999999999999999999)= 1
 0.001u 0.001s 0:00.00 0.0%      0+0k 0+0io 0pf+0w
 ```
 ### *5. BIBLIOGRAPHY/REFERENCES*
+- https://progintro.github.io/assets/pdf/hw1.pdf
+
 - https://www.geeksforgeeks.org/command-line-arguments-in-c-cpp/
 
 - https://www.geeksforgeeks.org/what-is-readme-md-file/?source=post_page-----8aad4e4e2a15--------------------------------#contents-of-readme-file
