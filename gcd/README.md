@@ -61,13 +61,13 @@ gcd(1000000000000000000, 999999999999999999)= 1
 0.001u 0.001s 0:00.00 0.0%      0+0k 0+0io 0pf+0w
 ```
 ### *5. BIBLIOGRAPHY/REFERENCES*
--https://www.geeksforgeeks.org/command-line-arguments-in-c-cpp/
+- https://www.geeksforgeeks.org/command-line-arguments-in-c-cpp/
 
--https://www.geeksforgeeks.org/what-is-readme-md-file/?source=post_page-----8aad4e4e2a15--------------------------------#contents-of-readme-file
+- https://www.geeksforgeeks.org/what-is-readme-md-file/?source=post_page-----8aad4e4e2a15--------------------------------#contents-of-readme-file
 
--https://math.libretexts.org/Courses/SUNY_Schenectady_County_Community_College/Discrete_Structures/08%3A_Topics_in_Number_Theory/8.01%3A_The_Greatest_Common_Divisor
+- https://math.libretexts.org/Courses/SUNY_Schenectady_County_Community_College/Discrete_Structures/08%3A_Topics_in_Number_Theory/8.01%3A_The_Greatest_Common_Divisor
 
--https://www.geogebra.org/m/ztbesvsd
+- https://www.geogebra.org/m/ztbesvsd
 
 
 
