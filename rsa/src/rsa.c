@@ -11,7 +11,7 @@ long long int is_prime (long long int x){
                 return 1;
             }
 	 }
-     	return 1;
+     	return 0;
 }
 
 
