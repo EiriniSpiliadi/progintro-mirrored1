@@ -63,7 +63,8 @@ int main (int argc, char *argv[]){
     long long int p= atoll(argv[4]);
     long long int q= atoll(argv[5]);
     long long int m;
-    long long int N=p*q;
+    long long int N;
+    N= p*q;
     if (scanf("%lld", &m)!= 1) {
         printf("Please enter a valid number\n");
 	return 1;
