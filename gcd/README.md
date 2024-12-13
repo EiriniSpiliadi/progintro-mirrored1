@@ -1,10 +1,8 @@
-##### ** PROJECT'S TITLE: **
+## **PROJECT'S TITLE:**
   HW1-The greatest common divisor (gcd)
-
-##### ** AUTHOR: **
+## AUTHOR:
   Eirini Spiliadi
-
-##### *** TABLE OF CONTENTS: ***
+## TABLE OF CONTENTS:
   1. Overview
   2. Build
   3. Usage
