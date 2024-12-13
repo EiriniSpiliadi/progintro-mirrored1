@@ -35,7 +35,7 @@ long long int phi(long long int d){            //d=N(=p*q)
 }
 
 long long int mod_pow (long long int m, long long int e, long long int N){
-    if (m == 1){
+    if (m == 0){
         return 0;
     }
     long long int result = 1;
@@ -45,7 +45,7 @@ long long int mod_pow (long long int m, long long int e, long long int N){
       result = (result*m) % N;
     }
     m = (m*m) % N;
-    e ++;     
+    e = e /2;     
     }
     return result;
 }
