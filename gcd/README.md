@@ -19,6 +19,47 @@ This program, apart from the library **stdio.h**, uses also the library **stdlib
 
 Moreover, in this program, the **gcd function** is used retrospectively in order to calculate **the greatest divisor of two numbers** and return this result in the main function. To sum up, in order to built the program, we need to use the **if statement** in order for the program to terminate (if needed) with the respective exit code. 
 
+### 3. USAGE:
+Τhe following command compiles the program into code:
+```
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src> gcc-O3-Wall-Wextra-Werror-pedantic-o gcd gcd.c 
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src> ./gcd 
+```
+After using the second command, you need to also provide the program with two numbers. Otherwise, the following message will be printed:
+
+Usage: ./gcd <num1> <num2>
+
+### 4. DEMO:
+After compiling the program, you can run it. 
+```
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd
+Usage: ./gcd <num1> <num2>
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>echo $?
+1
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd 1
+ Usage: ./gcd <num1> <num2>
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd 18 42
+gcd(18, 42) = 6
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd 42 18
+gcd(42, 18) = 6
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd-42 18
+gcd(-42, 18) = 6
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd 982451653 776531401
+gcd(982451653, 776531401) = 1
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd 78423360000000000 35241600000000000
+gcd(78423360000000000, 35241600000000000) = 960000000000
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd 68719476736 84767329979727872
+gcd(68719476736, 84767329979727872) = 68719476736
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>echo $?
+0
+```
+In addition, if you want to calculate the execution time of this program, you can do it by running the following command:
+```
+linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>time ./gcd 1000000000000000000 999999999999999999
+gcd(1000000000000000000, 999999999999999999)= 1
+0.001u 0.001s 0:00.00 0.0%      0+0k 0+0io 0pf+0w
+```
+
 
 
 
