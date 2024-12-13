@@ -69,5 +69,6 @@ gcd(1000000000000000000, 999999999999999999)= 1
 
 - https://www.geogebra.org/m/ztbesvsd
 
+- https://en.wikipedia.org/wiki/Euclidean_algorithm
 
 
