@@ -72,7 +72,7 @@ int main (int argc, char *argv[]){
         printf("Message is larger than N\n");
         return 1;
     }
-    if (strcmp(argv[1], "enc")!=0 && strcmp(argv[1],"dec")!=0){
+    if ((strcmp(argv[1], "enc")!=0) && (strcmp(argv[1],"dec")!=0)){
         printf(" First argument must be 'enc' or 'dec'\n");
         return 1;
     }
