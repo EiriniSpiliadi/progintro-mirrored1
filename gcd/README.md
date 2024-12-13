@@ -7,6 +7,7 @@
   2. Build
   3. Usage
   4. Demo
+  5. Bibliography/References
 ### *1.OVERVIEW*
 This project seeks to calculate the greatest common divisor of two numbers. More specifically, the greatest common divisor of two numbers, for example a and b, is the largest natural number that divides both a and b. The greatest common divisor of a and b is denoted by gcd(a,b).  
 For more information, you can visit: https://progintro.github.io/assets/pdf/hw1.pdf
@@ -19,7 +20,7 @@ This program, apart from the library **stdio.h**, uses also the library **stdlib
 
 Moreover, in this program, the **gcd function** is used retrospectively in order to calculate **the greatest divisor of two numbers** and return this result in the main function. To sum up, in order to built the program, we need to use the **if statement** in order for the program to terminate (if needed) with the respective exit code. 
 
-### 3. USAGE:
+### *3. USAGE*
 Τhe following command compiles the program into code:
 ```
 linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src> gcc-O3-Wall-Wextra-Werror-pedantic-o gcd gcd.c 
@@ -29,7 +30,7 @@ After using the second command, you need to also provide the program with two nu
 
 Usage: ./gcd <num1> <num2>
 
-### 4. DEMO:
+### *4. DEMO*
 After compiling the program, you can run it. 
 ```
 linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>./gcd
@@ -59,8 +60,10 @@ linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/gcd/src>time ./gcd 10000000000
 gcd(1000000000000000000, 999999999999999999)= 1
 0.001u 0.001s 0:00.00 0.0%      0+0k 0+0io 0pf+0w
 ```
-
-
-
+### *5. BIBLIOGRAPHY/REFERENCES*
+-https://www.geeksforgeeks.org/command-line-arguments-in-c-cpp/
+-https://www.geeksforgeeks.org/what-is-readme-md-file/?source=post_page-----8aad4e4e2a15--------------------------------#contents-of-readme-file
+-https://math.libretexts.org/Courses/SUNY_Schenectady_County_Community_College/Discrete_Structures/08%3A_Topics_in_Number_Theory/8.01%3A_The_Greatest_Common_Divisor
+-https://www.geogebra.org/m/ztbesvsd
 
 
