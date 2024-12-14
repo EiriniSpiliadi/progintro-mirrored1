@@ -9,5 +9,5 @@
   4. Demo
   5. Bibliography/References
 
-### * 1. OVERVIEW *
+### *1. OVERVIEW*
 This program is an attempt to implement the RSA (Rivest-Shamir-Adleman) Algorithm. More specifically, 
