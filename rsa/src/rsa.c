@@ -60,15 +60,6 @@ int main (int argc, char *argv[]){
     long long int m;
     long long int N;
     N= p*q;
-    if (scanf("%lld", &m)!= 1) {
-        printf("Please enter a valid number\n");
-	return 1;
-    }
-
-    if (m>N){
-        printf("Message is larger than N\n");
-        return 1;
-    }
     if ((strcmp(argv[1], "enc")!=0) && (strcmp(argv[1],"dec")!=0)){
         printf(" First argument must be 'enc' or 'dec'\n");
         return 1;
@@ -88,11 +79,22 @@ int main (int argc, char *argv[]){
         printf("e * d mod phi(N) is not 1\n");
         return 1;
     }
+    if (m>N){
+        printf("Message is larger than N\n");
+        return 1;
+    }
+
+    if (scanf("%lld", &m)!= 1) {
+        printf("Please enter a valid number\n");
+        return 1;
+    }
+
     if (strcmp(argv[1], "enc")==0 ){
         printf("%lld\n", mod_pow(m, e, N));
     } else { 
         printf("%lld\n", mod_pow(m, d, N));
     }
+
 return 0;
 }
 
