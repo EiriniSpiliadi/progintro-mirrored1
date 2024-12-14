@@ -74,12 +74,13 @@ int main (int argc, char *argv[]){
     } 
     if (gcd(e, phi(p,q))!=1){
         printf(" e is not coprime with phi(N)\n");
-    } 
+ 	return 1;
+   } 
     if (e*d%phi(p,q)!=1){
         printf("e * d mod phi(N) is not 1\n");
         return 1;
     }
-    if (m>N){
+    if (m>= N){
         printf("Message is larger than N\n");
         return 1;
     }
