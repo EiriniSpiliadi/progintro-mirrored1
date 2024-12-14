@@ -24,11 +24,6 @@ long long int gcd (long long int a, long long int b){ 		//The gcd function calcu
 }
 
 
-
-long long int phi(long long int p, long long int q){            //d=N(=p*q)
-	return (p-1)*(q-1);
-}
-
 long long int mod_pow (long long int m, long long int e, long long int N){
     if (m == 0){
         return 0;
@@ -59,7 +54,9 @@ int main (int argc, char *argv[]){
     long long int q= atoll(argv[5]);
     long long int m;
     long long int N;
+    long long int phi;
     N= p*q;
+    phi=(p-1)*(q-1);
     if ((strcmp(argv[1], "enc")!=0) && (strcmp(argv[1],"dec")!=0)){
         printf(" First argument must be 'enc' or 'dec'\n");
         return 1;
@@ -72,11 +69,11 @@ int main (int argc, char *argv[]){
         printf("p and q must be prime\n");
         return 1;
     } 
-    if (gcd(e, phi(p,q))!=1){
+    if (gcd(e, phi)!=1){
         printf(" e is not coprime with phi(N)\n");
  	return 1;
    } 
-    if (e*d%phi(p,q)!=1){
+    if (e*d%phi!=1){
         printf("e * d mod phi(N) is not 1\n");
         return 1;
     }
@@ -84,6 +81,11 @@ int main (int argc, char *argv[]){
         printf("Please enter a valid number\n");
         return 1;
     }
+    else if (scanf("%lld", &m)<0){
+	 printf("Negative numbers are not allowed.\n");
+         return 1;
+    }
+
     if (m>= N){
         printf("Message is larger than N\n");
         return 1;
