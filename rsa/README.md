@@ -1,4 +1,4 @@
-## PROJECT'S TITLE:
+## PROJECT'S TITLE:	
 	HW1- The RSA (Rivest-Shamir-Adleman) Algorithm
 ## AUTHOR:
 	Eirini Spiliadi
@@ -8,22 +8,9 @@
 	3. Usage
 	4. Demo 
 	5. Bibliography/References
-### * 1. OVERVIEW *
-
-
-
-### * 2. BUILT *
-
-
-
-### * 3. USAGE *
-
-
-
-### * 4. DEMO *
 
 
 
 
 
-### * 5. BIBLIOGRAPHY/REFRENCES * 
+
