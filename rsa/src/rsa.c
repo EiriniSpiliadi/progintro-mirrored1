@@ -81,10 +81,10 @@ int main (int argc, char *argv[]){
         printf("p and q must be prime\n");
         return 1;
     } 
-    if (gcd(e, phi(N))!=1){
+    if (gcd(e, phi(p,q))!=1){
         printf(" e is not coprime with phi(N)\n");
     } 
-    if (e*(d%phi(N))!=1){
+    if (e*(d%phi(p,q))!=1){
         printf("e * d mod phi(N) is not 1\n");
         return 1;
     }
