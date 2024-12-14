@@ -81,7 +81,7 @@ int main (int argc, char *argv[]){
         printf("Please enter a valid number\n");
         return 1;
     }
-    else if (scanf("%lld", &m)<=0){
+    if (m<0){
 	 printf("Negative numbers are not allowed.\n");
          return 1;
     }
