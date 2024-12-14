@@ -80,13 +80,12 @@ int main (int argc, char *argv[]){
         printf("e * d mod phi(N) is not 1\n");
         return 1;
     }
-    if (m>= N){
-        printf("Message is larger than N\n");
-        return 1;
-    }
-
     if (scanf("%lld", &m)!= 1) {
         printf("Please enter a valid number\n");
+        return 1;
+    }
+    if (m>= N){
+        printf("Message is larger than N\n");
         return 1;
     }
 
