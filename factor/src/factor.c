@@ -4,8 +4,6 @@
 
 
 
-
-
 long long int is_prime (long long int x){			//A number is given from the main function (from the user).
         int i; 							//The variable i is used as a counter for the following loop.
         if (x<=1){						//If the number has the value 1,
@@ -20,3 +18,32 @@ long long int is_prime (long long int x){			//A number is given from the main fu
 }
 //End of function: is_prime
 
+long long int semiprime (long long int x){
+	int i;
+	for (i = 2; i <= x / 2; i++) {
+   	    if (x % i == 0) {
+      		x = x / i;
+      		if (is_prime(i)==0 && is_prime(result)==0) {
+       			 return 0;
+      		}
+    	    }
+  	}
+	return 1;
+}
+
+int main (int argc, int *argv[]){
+	if (argc!= 2){
+	   printf("Usage: ./factor <semiprime>\n");
+	   return 1;
+	}
+
+
+
+
+
+
+
+
+
+
+}
