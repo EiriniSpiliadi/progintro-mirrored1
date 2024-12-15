@@ -35,7 +35,7 @@ long long int semiprime (long long int x){
 int main (int argc, char *argv[]){
 	int number;
 	if (argc!= 2){
-	   printf("Usage: ./factor <semiprime>\n", argv[0]);
+	   printf("Usage: %s ./factor <semiprime>\n", argv[0]);
 	   return 1;
 	}
 	int x= atoi(argv[1]);
