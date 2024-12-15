@@ -18,7 +18,7 @@ long long int is_prime (long long int x){			//A number is given from the main fu
 }
 //End of function: is_prime
 
-long long int semiprime (long long int x){
+int semiprime (long long int x){
 	int i, result=0;
 	for (i = 2; i <= x / 2; i++) {
    	    if (x % i == 0) {
@@ -38,6 +38,6 @@ int main (int argc, char *argv[]){
 	   return 1;
 	}
 	int x= atoi(argv[1]); 
-	printf("%s\n", semiprime(x));
+	printf("%d\n", semiprime(x));
 return 0;
 }
