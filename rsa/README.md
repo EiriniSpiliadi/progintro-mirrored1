@@ -19,4 +19,4 @@ This program, apart from the library stdio.h, uses also the library stdlib.h, wh
 
 -argv is an array of character pointers listing all the arguments given from the user.
 
-Moreover, 
+Moreover, in this program, the **gcd function** is used in order to calculate the greatest common divisor of two numbers and return this result in the main function.
