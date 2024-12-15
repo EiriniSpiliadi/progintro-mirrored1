@@ -19,7 +19,7 @@ long long int is_prime (long long int x){			//A number is given from the main fu
 //End of function: is_prime
 
 long long int semiprime (long long int x){
-	int i;
+	int i, result=0;
 	for (i = 2; i <= x / 2; i++) {
    	    if (x % i == 0) {
       		x = x / i;
@@ -35,9 +35,10 @@ long long int semiprime (long long int x){
 int main (int argc, int *argv[]){
 	int number;
 	if (argc!= 2){
-	   printf("Usage: ./factor <semiprime>\n");
+	   printf("Usage: ./factor <semiprime>\n", argv[0]);
 	   return 1;
 	}
+	int x= atoi(argv[1]);
 	if (scanf("%d", &number)!= 1) {						//This if statement ckecks if scanf was successful.
            printf("Please enter a valid number\n");
            return 1;								//Otherwise, the program should be terminated with the exit code: 1
