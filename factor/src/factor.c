@@ -1,7 +1,7 @@
 /*File: factor.c*/
 /*Author: Eirini Spiliadi*/
 #include <stdio.h>
-
+#include <stdlib.h>
 
 
 long long int is_prime (long long int x){			//A number is given from the main function (from the user).
@@ -32,7 +32,7 @@ long long int semiprime (long long int x){
 	return 1;
 }
 
-int main (int argc, int *argv[]){
+int main (int argc, char *argv[]){
 	int number;
 	if (argc!= 2){
 	   printf("Usage: ./factor <semiprime>\n", argv[0]);
@@ -48,15 +48,4 @@ int main (int argc, int *argv[]){
 	    return 1;
 	}
 return 0;
-}
-
-
-
-
-
-
-
-
-
-
 }
