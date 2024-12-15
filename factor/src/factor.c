@@ -38,6 +38,6 @@ int main (int argc, char *argv[]){
 	   return 1;
 	}
 	int x= atoi(argv[1]); 
-	semiprime(x);
+	printf("%s\n", semiprime(x));
 return 0;
 }
