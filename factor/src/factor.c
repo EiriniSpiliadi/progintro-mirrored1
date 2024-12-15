@@ -38,13 +38,9 @@ int main (int argc, char *argv[]){
 	   printf("Usage: %s ./factor <semiprime>\n", argv[0]);
 	   return 1;
 	}
-	int x= atoi(argv[1]);
-	if (scanf("%d", &number)!= 1) {						//This if statement ckecks if scanf was successful.
-           printf("Please enter a valid number\n");
-           return 1;								//Otherwise, the program should be terminated with the exit code: 1
-   	} 
-	if (semiprime(number)==1){
-	    printf("%d is not semiprime\n", number);
+	int x= atoi(argv[1]); 
+	if (semiprime(x)==1){
+	    printf("%d is not semiprime\n", x);
 	    return 1;
 	}
 return 0;
