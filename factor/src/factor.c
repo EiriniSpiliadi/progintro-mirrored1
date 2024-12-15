@@ -24,7 +24,8 @@ long long int semiprime (long long int x){
    	    if (x % i == 0) {
       		x = x / i;
       		if (is_prime(i)==0 && is_prime(result)==0) {
-       			 return 0;
+       			 printf("Factors:%d,%d\n", result, i);
+			 return 0;
       		}
     	    }
   	}
@@ -32,10 +33,21 @@ long long int semiprime (long long int x){
 }
 
 int main (int argc, int *argv[]){
+	int number;
 	if (argc!= 2){
 	   printf("Usage: ./factor <semiprime>\n");
 	   return 1;
 	}
+	if (scanf("%d", &number)!= 1) {						//This if statement ckecks if scanf was successful.
+           printf("Please enter a valid number\n");
+           return 1;								//Otherwise, the program should be terminated with the exit code: 1
+   	} 
+	if (semiprime(number)==1){
+	    printf("%d is not semiprime\n", number);
+	    return 1;
+	}
+return 0;
+}
 
 
 
