@@ -18,7 +18,7 @@ This program, apart from the library **stdio.h**, uses also the library **stdlib
 
 -**argv** is an array of character pointers listing all the arguments given from the user.
 
-Moreover, in this program, the **gcd function** is used retrospectively in order to calculate **the greatest divisor of two numbers** and return this result in the main function. To sum up, in order to built the program, we need to use the **if statement** in order for the program to terminate (if needed) with the respective exit code. 
+Moreover, in this program, the **gcd function** is used retrospectively in order to calculate **the greatest common divisor of two numbers** and return this result in the main function. To sum up, in order to built the program, we need to use the **if statement** in order for the program to terminate (if needed) with the respective exit code. 
 
 ### *3. USAGE*
 Τhe following command compiles the program into code:
