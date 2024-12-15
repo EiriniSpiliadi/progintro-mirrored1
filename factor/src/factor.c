@@ -38,9 +38,6 @@ int main (int argc, char *argv[]){
 	   return 1;
 	}
 	int x= atoi(argv[1]); 
-	if (semiprime(x)==1){
-	    printf("%d is not semiprime\n", x);
-	    return 1;
-	}
+	semiprime(x);
 return 0;
 }
