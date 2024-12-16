@@ -24,8 +24,7 @@ int semiprime (long long int x){
    	    if (x % i == 0) {
       		result = x / i;
       		if (is_prime(i)==0 && is_prime(result)==0) {
-       			 printf("Factors:%d,%d\n", result, i);
-			 return 0;
+       			 printf("Factors: %d %d\n", i, result);
       		}
     	    }
   	}
@@ -34,7 +33,7 @@ int semiprime (long long int x){
 
 int main (int argc, char *argv[]){
 	if (argc!= 2){
-	   printf("Usage: %s ./factor <semiprime>\n", argv[0]);
+	   printf("Usage: %s <semiprime>\n", argv[0]);
 	   return 1;
 	}
 	int x= atoi(argv[1]); 
