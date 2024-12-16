@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 
-long long int is_prime (long long int x){			//A number is given from the main function (from the user).
+unsigned long long int is_prime (unsigned long long int x){			//A number is given from the main function (from the user).
         int i; 							//The variable i is used as a counter for the following loop.
         if (x<=1){						//If the number has the value 1,
             return 1;						//then it is not a prime number (exit code: 1)
@@ -18,8 +18,9 @@ long long int is_prime (long long int x){			//A number is given from the main fu
 }
 //End of function: is_prime
 
-int semiprime (long long int x){
-	int i, result=0;
+unsigned long long int semiprime (unsigned long long int x){
+	int i;
+	unsigned long long int result=0;
 	for (i = 2; i <= x / 2; i++) {
    	    if (x % i == 0) {
       		result = x / i;
@@ -37,7 +38,7 @@ int main (int argc, char *argv[]){
 	   printf("Usage: %s <semiprime>\n", argv[0]);
 	   return 1;
 	}
-	int x= atoi(argv[1]); 
+	unsigned long long int x= atoll(argv[1]); 
 	semiprime(x);
 return 0;
 }
