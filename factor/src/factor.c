@@ -5,7 +5,7 @@
 
 
 unsigned long long int is_prime (unsigned long long int x){			//A number is given from the main function (from the user).
-        int i; 							//The variable i is used as a counter for the following loop.
+       unsigned long long int i; 							//The variable i is used as a counter for the following loop.
         if (x<=1){						//If the number has the value 1,
             return 1;						//then it is not a prime number (exit code: 1)
         }
@@ -19,7 +19,7 @@ unsigned long long int is_prime (unsigned long long int x){			//A number is give
 //End of function: is_prime
 
 unsigned long long int semiprime (unsigned long long int x){
-	int i;
+	unsigned long long int i;
 	unsigned long long int result=0;
 	for (i = 2; i <= (x / 2); i++) {
    	    if (x % i == 0) {
