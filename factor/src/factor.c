@@ -22,7 +22,7 @@ int semiprime (long long int x){
 	int i, result=0;
 	for (i = 2; i <= x / 2; i++) {
    	    if (x % i == 0) {
-      		x = x / i;
+      		result = x / i;
       		if (is_prime(i)==0 && is_prime(result)==0) {
        			 printf("Factors:%d,%d\n", result, i);
 			 return 0;
