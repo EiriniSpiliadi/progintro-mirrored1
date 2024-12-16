@@ -1,9 +1,10 @@
 /*File: factor.c*/
 /*Author: Eirini Spiliadi*/
+/*This program describes how to factorize a number that is semiprime, which means that this number is the product of two prime numbers.*/
 #include <stdio.h>
 #include <stdlib.h>
 
-
+//The following function is called: is_prime. This function checks if a number is prime, in other words, a number that can only be divided by itself and 1.
 unsigned long long int is_prime (unsigned long long int x){			//A number is given from the main function (from the user).
        unsigned long long int i; 							//The variable i is used as a counter for the following loop.
         if (x<=1){						//If the number has the value 1,
@@ -18,8 +19,10 @@ unsigned long long int is_prime (unsigned long long int x){			//A number is give
 }
 //End of function: is_prime
 
+
+//The following function is called: semiprime. This function checks if a number is semiprime, in other words if a number given is the product of two other prime numbers.
 unsigned long long int semiprime (unsigned long long int x){
-	unsigned long long int i;
+	unsigned long long int i;				//The variable i represents a counter. This counter has the value 2.
 	unsigned long long int result=0;
 	for (i = 2; i <= (x / 2); i++) {
    	    if (x % i == 0) {
