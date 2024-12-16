@@ -21,11 +21,11 @@ unsigned long long int is_prime (unsigned long long int x){			//A number is give
 unsigned long long int semiprime (unsigned long long int x){
 	int i;
 	unsigned long long int result=0;
-	for (i = 2; i <= x / 2; i++) {
+	for (i = 2; i <= (x / 2); i++) {
    	    if (x % i == 0) {
       		result = x / i;
       		if (is_prime(i)==0 && is_prime(result)==0) {
-       			 printf("Factors: %d %d\n", i, result);
+       			 printf("Factors: %d %lld\n", i, result);
 			 return 0;
       		}
     	    }
