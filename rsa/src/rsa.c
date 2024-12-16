@@ -1,6 +1,6 @@
 /*File: rsa.c*/
 /*Author: Eirini Spiliadi*/
-/*This prograam describes the RSA (Rivest-Shamir-Adleman) Algorithm, which is used to encrypt and decrypt any message.*/
+/*This program describes the RSA (Rivest-Shamir-Adleman) Algorithm, which is used to encrypt and decrypt any message.*/
 #include <stdio.h>
 #include <stdlib.h>						//This library is used for the atoll function.
 #include <string.h>						//This library is used for the strcmp function.
