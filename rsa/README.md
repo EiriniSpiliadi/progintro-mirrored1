@@ -35,7 +35,7 @@ In order to built the program, we also need to check if **scanf** was succcessfu
 linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/rsa/src>gcc -O3 -Wall -Wextra -Werror -pedantic -o rsa rsa.c 
 linux28:/home/users/sdi2400184/hw1-EiriniSpiliadi/rsa/src>./rsa 
 ```
-After using the second command, you need to also provide the program with two numbers. Otherwise, the following message will be printed:
+After using the second command, you need to also provide the program with an operation (encryption or decryption) and four numbers. Otherwise, the following message will be printed:
 
 Usage: ./rsa enc|dec <exp_exp> <priv_exp> <prime1> <prime2>
 
@@ -125,8 +125,6 @@ In addition, if you want to calculate the execution time of this program, you ca
 -https://en.wikipedia.org/wiki/Euler%27s_totient_function
 
 -https://rsa-calculator.netlify.app/
-
--https://en.wikipedia.org/wiki/Semiprime
 
 -https://en.wikipedia.org/wiki/Exponentiation_by_squaring
 
