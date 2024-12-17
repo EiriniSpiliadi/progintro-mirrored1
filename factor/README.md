@@ -32,7 +32,7 @@ Moreover, the functions that were used in order to built this program are:
 linux14:/home/users/sdi2400184/hw1-EiriniSpiliadi/factor/src>gcc -O3 -Wall -Wextra -Werror -o factor factor.c -lm
 linux14:/home/users/sdi2400184/hw1-EiriniSpiliadi/factor/src>./factor 
 ```
-After using the second command, you need to also provide the program with two numbers. Otherwise, the following message will be printed:
+After using the second command, you need to also provide the program with a number. Otherwise, the following message will be printed:
 
 Usage: ./factor <semiprime>
 
