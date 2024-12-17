@@ -30,4 +30,4 @@ int main (int argc, char *argv[]){				//The command argc is used in order to che
     printf("gcd(%lld, %lld)= %lld\n", num1, num2, final_result);//the greatest common divisor of the two numbers provided is printed as it is.
     return 0;							//The program is terminated with the exit code: 0.
 }
-//End of program//
+//End of program
